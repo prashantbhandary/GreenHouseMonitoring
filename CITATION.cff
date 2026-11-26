@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying report below."
+title: "GreenHouseMonitoring"
+type: software
+authors:
+  - family-names: "Bhattarai"
+    given-names: "Icchya"
+  - family-names: "Tiwari"
+    given-names: "Nandita"
+  - family-names: "Bhandari"
+    given-names: "Prashant"
+    email: "santhprashant@gmail.com"
+  - family-names: "Shrestha"
+    given-names: "Sujal"
+  - family-names: "Tiwari"
+    given-names: "Hom Nath"
+repository-code: "https://github.com/prashantbhandary/GreenHouseMonitoring"
+url: "https://www.researchgate.net/publication/418396578"
+doi: "10.13140/RG.2.2.30919.12966"
+date-released: "2026-05-01"
+preferred-citation:
+  type: report
+  title: "Solar-Powered Real-Time Greenhouse Automation with ESP32 and Bluetooth Low Energy: Design and a Field Comparison of Automatic and Manual Control"
+  authors:
+    - family-names: "Bhattarai"
+      given-names: "Icchya"
+    - family-names: "Tiwari"
+      given-names: "Nandita"
+    - family-names: "Bhandari"
+      given-names: "Prashant"
+      email: "santhprashant@gmail.com"
+    - family-names: "Shrestha"
+      given-names: "Sujal"
+    - family-names: "Tiwari"
+      given-names: "Hom Nath"
+  institution:
+    name: "IOE Pashchimanchal Campus, Tribhuvan University"
+  year: 2026
+  month: 5
+  url: "https://www.researchgate.net/publication/418396578"
+  doi: "10.13140/RG.2.2.30919.12966"

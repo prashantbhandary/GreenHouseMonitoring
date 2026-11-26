@@ -1,6 +1,12 @@
 # GreenHouse Monitoring System
 
+[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.30919.12966-blue)](https://doi.org/10.13140/RG.2.2.30919.12966)
+
 An ESP32-based greenhouse monitoring system with sensor data collection, OLED display, and Bluetooth Low Energy (BLE) connectivity.
+
+## Paper
+This project is described in a technical report:
+**Solar-Powered Real-Time Greenhouse Automation with ESP32 and Bluetooth Low Energy: Design and a Field Comparison of Automatic and Manual Control** — Icchya Bhattarai, Nandita Tiwari, **Prashant Bhandari**, Sujal Shrestha and Hom Nath Tiwari, 2026. [Read the paper](https://www.researchgate.net/publication/418396578) · DOI: [10.13140/RG.2.2.30919.12966](https://doi.org/10.13140/RG.2.2.30919.12966)
 
 ## Features
 
